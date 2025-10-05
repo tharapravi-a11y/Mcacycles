@@ -4,6 +4,7 @@
 int main()
 {{
 int a[100],n,i,data,pos;
+printf("hello");
 printf("enter the length\n");
 scanf("%d",&n);
 printf("enter the array\n");
